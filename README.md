@@ -1,9 +1,19 @@
-- 👋 Hi, I’m @MisterMassad
-- 👀 I’m interested in C, C++, Python and ReactNative.
-- 🌱 I’m currently learning C and C++, and looking forward to starting AI.
-- 💞️ I’m looking to collaborate on C and C++ projects, or website developing projects.
+# Michel Massad
 
-<!---
-MisterMassad/MisterMassad is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Computer Science graduate interested in C++, C and computer vision. Based in Israel and looking for junior software engineering opportunities.
+
+## Selected projects
+
+| Project | Focus | Technologies |
+| --- | --- | --- |
+| [Monocular Mapping](https://github.com/MisterMassad/FullSlamProject) | Camera trajectory, sparse mapping, PnP and pose refinement | Python, OpenCV, NumPy, VisPy |
+| [Camera Pose Estimation](https://github.com/MisterMassad/RoboticsProject) | Relative pose from two calibrated images | Python, OpenCV, SIFT/ORB |
+| [ideaMapper](https://github.com/MisterMassad/ideaMapper) | Collaborative mind maps and Firebase-to-Supabase migration | React, ReactFlow, Supabase |
+
+Additional project: [Monocular Visual Odometry](https://github.com/MisterMassad/MonocularVOImages).
+
+**Languages:** C++, C, Python, Java, JavaScript and SQL.
+
+**Tools:** Git, GitHub and OpenCV.
+
+**Spoken languages:** Arabic, Hebrew and English.
